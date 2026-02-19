@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64", "torch>=2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opensplat-cpu"
+version = "0.1.0"
+description = "CPU Gaussian Splatting rasterizer from OpenSplat, exposed via Python bindings"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.8"
+dependencies = ["torch>=2.0"]
+
+[project.optional-dependencies]
+examples = ["Pillow"]
